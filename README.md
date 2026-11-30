@@ -6,7 +6,7 @@
     <br />
 </div>
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,472 | 🐛 103 | 📅 2026-09-02 [![Build Status](https://app.travis-ci.com/sporto/awesome-elm.svg?branch=master)](https://app.travis-ci.com/sporto/awesome-elm)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,010 | 🐛 103 | 📅 2026-09-02 [![Build Status](https://app.travis-ci.com/sporto/awesome-elm.svg?branch=master)](https://app.travis-ci.com/sporto/awesome-elm)
 
 A community driven list of useful Elm tutorials, libraries and software.
 Inspired by the [awesome](#more-awesome) list thing. Feel free to [improve](https://github.com/sporto/awesome-elm/blob/master/CONTRIBUTION.md) this list.
@@ -208,7 +208,7 @@ These are mostly conference talks, for videos about learning Elm look at the [Le
 
 Tools and libraries to test your Elm applications
 
-* [Elm test](https://github.com/elm-explorations/test) ⭐ 245 | 🐛 70 | 🌐 Elm | 📅 2026-10-09 - Unit and fuzz tests
+* [Elm test](https://github.com/elm-explorations/test) ⭐ 245 | 🐛 71 | 🌐 Elm | 📅 2026-10-09 - Unit and fuzz tests
 * [Elm Program test](https://github.com/avh4/elm-program-test/tree/3.0.0) ⭐ 95 | 🐛 50 | 🌐 Elm | 📅 2026-05-18 - Test complete Elm programs
 * [Elm Spec](https://github.com/brian-watkins/elm-spec) ⭐ 33 | 🐛 16 | 🌐 Elm | 📅 2023-08-19 - Describe the behavior of Elm programs.
 
@@ -218,8 +218,8 @@ Tools and libraries to test your Elm applications
 
 ## Code generators
 
-* [OpenApi Generator](https://github.com/OpenAPITools/openapi-generator) ⭐ 26,881 | 🐛 5,921 | 🌐 Java | 📅 2026-11-27 - Generate OpenApi types for Elm.
-* [Quicktype](https://github.com/quicktype/quicktype) ⭐ 13,915 | 🐛 249 | 🌐 TypeScript | 📅 2026-10-30 - Generate JSON decoders and encoders from JSON
+* [OpenApi Generator](https://github.com/OpenAPITools/openapi-generator) ⭐ 26,885 | 🐛 5,915 | 🌐 Java | 📅 2026-11-29 - Generate OpenApi types for Elm.
+* [Quicktype](https://github.com/quicktype/quicktype) ⭐ 13,917 | 🐛 250 | 🌐 TypeScript | 📅 2026-10-30 - Generate JSON decoders and encoders from JSON
 * [elm-graphql](https://github.com/dillonkearns/elm-graphql) ⭐ 790 | 🐛 39 | 🌐 Elm | 📅 2026-11-23 - Generate GraphQl client code from GraphQL schemas
 * [Elm TypeScript Interop](https://github.com/dillonkearns/elm-typescript-interop) ⚠️ Archived - Generate TypeScript definitions from Elm (`Elm TS Interop` is an improved version of this).
 * [Elm CodeGen](https://github.com/mdgriffith/elm-codegen) ⭐ 144 | 🐛 20 | 🌐 Elm | 📅 2026-04-21 - Generate Elm code
@@ -264,7 +264,7 @@ You can find hundreds of high quality packages at:
 *Good starting point for a new Elm project.*
 
 * [create-elm-app](https://github.com/halfzebra/create-elm-app) ⭐ 1,676 | 🐛 54 | 🌐 JavaScript | 📅 2026-11-20 - Create Elm apps with no build configuration.
-* [elm-live](https://github.com/wking-io/elm-live) ⭐ 1,068 | 🐛 52 | 🌐 JavaScript | 📅 2022-06-18 - A flexible dev server for Elm. Live reload included.
+* [elm-live](https://github.com/wking-io/elm-live) ⭐ 1,067 | 🐛 52 | 🌐 JavaScript | 📅 2022-06-18 - A flexible dev server for Elm. Live reload included.
 * [Elm Batteries](https://github.com/cedricss/elm-batteries) ⭐ 118 | 🐛 1 | 🌐 Elm | 📅 2021-10-21 - A project template and generator for Elm, Parcel, Cypress and Netlify
 * [elm-webpack-4-starter](https://github.com/romariolopezc/elm-webpack-4-starter) ⭐ 113 | 🐛 25 | 🌐 Elm | 📅 2024-09-04 - Elm webpack 4 starter template.
 * [elm-boil](https://github.com/GioPat/elm-boil) ⭐ 20 | 🐛 2 | 🌐 JavaScript | 📅 2023-03-05 - Command Line Utility for creating an Elm boilerplate project easy to run, build and get deployed
@@ -299,7 +299,7 @@ You can find hundreds of high quality packages at:
 ## Static analysis
 
 * [Elm Analyse](https://github.com/stil4m/elm-analyse) ⭐ 414 | 🐛 74 | 🌐 Elm | 📅 2023-04-19 - Linter for the Elm programming language.
-* [Elm Review](https://github.com/jfmengels/elm-review) ⭐ 285 | 🐛 16 | 🌐 Elm | 📅 2026-11-17 - Code reviewer for the Elm programming language.
+* [Elm Review](https://github.com/jfmengels/elm-review) ⭐ 286 | 🐛 16 | 🌐 Elm | 📅 2026-11-17 - Code reviewer for the Elm programming language.
 
 **[:top: back to top](#table-of-contents)**
 
@@ -429,7 +429,7 @@ You can find hundreds of high quality packages at:
 * [Elm Example App](https://github.com/sporto/elm-example-app) ⭐ 436 | 🐛 4 | 🌐 Elm | 📅 2018-12-10 - A small SPA example in Elm to learn the basics
 * [Kanban Board in Elm](https://github.com/huytd/kanelm) ⭐ 308 | 🐛 2 | 🌐 Elm | 📅 2019-04-24 - A kanban board (trello-alike) built with Elm and HTML5 Drag & Drop API
 * [Gipher](https://github.com/matthieu-beteille/gipher) ⭐ 223 | 🐛 3 | 🌐 Elm | 📅 2016-08-19 - A Tinder-like application for gifs built with elm and firebase!
-* [Collection of examples](https://github.com/halfzebra/elm-examples) ⭐ 210 | 🐛 1 | 🌐 JavaScript | 📅 2019-02-04 - A collection of examples with advanced techniques for real-world Elm apps.
+* [Collection of examples](https://github.com/halfzebra/elm-examples) ⭐ 209 | 🐛 1 | 🌐 JavaScript | 📅 2019-02-04 - A collection of examples with advanced techniques for real-world Elm apps.
 * [Elm Narrative Engine](https://github.com/jschomay/elm-narrative-engine) ⭐ 139 | 🐛 0 | 🌐 Elm | 📅 2023-08-18 - A framework for building interactive fiction style stories in Elm. Detailed example [elmnarrativeengine.com](https://elmnarrativeengine.com) shows how to build a "chose your own adventure" game; perfect for beginners. **Elm v.0.19**
 * [TodoMVC with JSON API](https://github.com/andrewsuzuki/elm-todo-rest-api) ⭐ 102 | 🐛 3 | 🌐 Elm | 📅 2017-09-27 - Bare-bones, modular, heavily-documented todo app with JSON API persistence.
 * [TodoMVC in Electron](https://github.com/nirgn975/Elmctron) ⚠️ Archived -  Documented and tested implementation of the Elm TodoMVC app in Electron.
@@ -492,17 +492,17 @@ You can find hundreds of high quality packages at:
 
 *Some projects influenced by Elm*
 
-* [Iced](https://github.com/hecrj/iced) ⭐ 32,160 | 🐛 542 | 🌐 Rust | 📅 2026-11-19 - A cross-platform GUI library for Rust, inspired by Elm
-* [Hyperapp](https://github.com/jorgebucaran/hyperapp) ⭐ 19,185 | 🐛 15 | 🌐 JavaScript | 📅 2025-03-20 - A library that provide The Elm Architecture in JavaScript.
-* [Roc](https://github.com/roc-lang/roc) ⭐ 6,216 | 🐛 427 | 🌐 Zig | 📅 2026-11-28 - A language that targets WebAssembly and machine code inspired by Elm.
-* [Lustre](https://github.com/lustre-labs/lustre) ⭐ 2,516 | 🐛 11 | 🌐 Gleam | 📅 2026-11-25 - A library that provides The Elm Architecture in Gleam.
+* [Iced](https://github.com/hecrj/iced) ⭐ 32,166 | 🐛 542 | 🌐 Rust | 📅 2026-11-19 - A cross-platform GUI library for Rust, inspired by Elm
+* [Hyperapp](https://github.com/jorgebucaran/hyperapp) ⭐ 19,184 | 🐛 15 | 🌐 JavaScript | 📅 2025-03-20 - A library that provide The Elm Architecture in JavaScript.
+* [Roc](https://github.com/roc-lang/roc) ⭐ 6,218 | 🐛 442 | 🌐 Zig | 📅 2026-11-28 - A language that targets WebAssembly and machine code inspired by Elm.
+* [Lustre](https://github.com/lustre-labs/lustre) ⭐ 2,517 | 🐛 11 | 🌐 Gleam | 📅 2026-11-25 - A library that provides The Elm Architecture in Gleam.
 * [Miso](https://github.com/dmjio/miso) ⭐ 2,450 | 🐛 28 | 🌐 Haskell | 📅 2026-11-24 - A library that provides The Elm Architecture in Haskell.
 * [Sauron](https://github.com/ivanceras/sauron) ⭐ 2,064 | 🐛 7 | 🌐 Rust | 📅 2025-01-27 - A library that provides The Elm Architecture in Rust targeting the web.
-* [Fabulous](https://github.com/fsprojects/Fabulous) ⭐ 1,307 | 🐛 9 | 🌐 F# | 📅 2026-11-27 - F# Functional App Development, using declarative dynamic UI
-* [Mobius](https://github.com/spotify/mobius) ⭐ 1,264 | 🐛 4 | 🌐 Java | 📅 2026-11-23 - Elm-like abstractions for android apps, created by Spotify.
+* [Fabulous](https://github.com/fsprojects/Fabulous) ⭐ 1,308 | 🐛 9 | 🌐 F# | 📅 2026-11-27 - F# Functional App Development, using declarative dynamic UI
+* [Mobius](https://github.com/spotify/mobius) ⭐ 1,264 | 🐛 6 | 🌐 Java | 📅 2026-11-23 - Elm-like abstractions for android apps, created by Spotify.
 * [Elchemy](https://github.com/wende/elchemy) ⚠️ Archived - Write Elixir code using statically-typed Elm-like syntax
 * [Elmish](https://github.com/elmish/elmish) ⭐ 912 | 🐛 8 | 🌐 F# | 📅 2026-11-16 - Elm-like abstractions for F# apps
-* [Bucklescript-TEA](https://github.com/OvermindDL1/bucklescript-tea) ⭐ 598 | 🐛 45 | 🌐 JavaScript | 📅 2024-06-11 - The Elm Architecture based on OCaml / Reason and [Bucklescript](https://bucklescript.github.io/)
+* [Bucklescript-TEA](https://github.com/OvermindDL1/bucklescript-tea) ⭐ 597 | 🐛 45 | 🌐 JavaScript | 📅 2024-06-11 - The Elm Architecture based on OCaml / Reason and [Bucklescript](https://bucklescript.github.io/)
 * [Flame](https://github.com/easafe/purescript-flame) ⭐ 323 | 🐛 8 | 🌐 PureScript | 📅 2026-11-16 - A library that provides The Elm Architecture in PureScript.
 * [React-tea-cup](https://github.com/vankeisb/react-tea-cup) ⭐ 35 | 🐛 4 | 🌐 TypeScript | 📅 2026-05-06 - A thin library that provides The Elm Architecture in react, used by IBM.
 * [Bolero](https://fsbolero.io/) - F# in WebAssembly using Elmish
@@ -536,8 +536,8 @@ You can find hundreds of high quality packages at:
 
 Awesome Elm is just a part of awesome thing, get more here:
 
-* [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,472 | 🐛 103 | 📅 2026-09-02 by [**@sindresorhus**](https://github.com/sindresorhus)
-* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,812 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 by [**@bayandin**](https://github.com/bayandin)
+* [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,010 | 🐛 103 | 📅 2026-09-02 by [**@sindresorhus**](https://github.com/sindresorhus)
+* [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,815 | 🐛 67 | 🌐 Ruby | 📅 2024-06-02 by [**@bayandin**](https://github.com/bayandin)
 
 **[:top: back to top](#table-of-contents)**
 
@@ -549,4 +549,4 @@ Awesome Elm is just a part of awesome thing, get more here:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

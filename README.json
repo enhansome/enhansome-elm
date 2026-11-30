@@ -283,7 +283,7 @@
             "language": "Elm",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-09T12:50:53Z",
-            "open_issues": 70,
+            "open_issues": 71,
             "owner": "elm-explorations",
             "repo": "test",
             "stars": 245,
@@ -357,11 +357,11 @@
             "id": 133134007,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:13:22Z",
-            "open_issues": 5921,
+            "last_commit": "2026-11-29T23:50:55Z",
+            "open_issues": 5915,
             "owner": "OpenAPITools",
             "repo": "openapi-generator",
-            "stars": 26881,
+            "stars": 26885,
             "topics": [
               "api",
               "api-client",
@@ -393,10 +393,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T02:49:13Z",
-            "open_issues": 249,
+            "open_issues": 250,
             "owner": "glideapps",
             "repo": "quicktype",
-            "stars": 13915,
+            "stars": 13917,
             "topics": [
               "cplusplus",
               "csharp",
@@ -717,7 +717,7 @@
             "open_issues": 52,
             "owner": "wking-io",
             "repo": "elm-live",
-            "stars": 1068,
+            "stars": 1067,
             "topics": [
               "developer-tools",
               "elm",
@@ -1089,7 +1089,7 @@
             "open_issues": 16,
             "owner": "jfmengels",
             "repo": "elm-review",
-            "stars": 285,
+            "stars": 286,
             "topics": [
               "code-quality",
               "elm",
@@ -1962,7 +1962,7 @@
             "open_issues": 1,
             "owner": "halfzebra",
             "repo": "elm-examples",
-            "stars": 210,
+            "stars": 209,
             "topics": [
               "architecture",
               "elm",
@@ -2461,7 +2461,7 @@
             "open_issues": 542,
             "owner": "iced-rs",
             "repo": "iced",
-            "stars": 32160,
+            "stars": 32166,
             "topics": [
               "elm",
               "graphics",
@@ -2493,7 +2493,7 @@
             "open_issues": 15,
             "owner": "hyperapp",
             "repo": "hyperapp",
-            "stars": 19185,
+            "stars": 19184,
             "topics": [
               "framework",
               "javascript",
@@ -2516,10 +2516,10 @@
             "language": "Zig",
             "license": "UPL-1.0",
             "last_commit": "2026-11-28T18:45:28Z",
-            "open_issues": 427,
+            "open_issues": 442,
             "owner": "roc-lang",
             "repo": "roc",
-            "stars": 6216,
+            "stars": 6218,
             "topics": [
               "functional-language",
               "functional-programming",
@@ -2545,7 +2545,7 @@
             "open_issues": 11,
             "owner": "lustre-labs",
             "repo": "lustre",
-            "stars": 2516,
+            "stars": 2517,
             "topics": []
           },
           "first_seen": "2026-08-28T05:14:31.140Z"
@@ -2629,7 +2629,7 @@
             "open_issues": 9,
             "owner": "fabulous-dev",
             "repo": "Fabulous",
-            "stars": 1307,
+            "stars": 1308,
             "topics": [
               "declarative-ui",
               "fabulous",
@@ -2652,7 +2652,7 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-23T15:01:50Z",
-            "open_issues": 4,
+            "open_issues": 6,
             "owner": "spotify",
             "repo": "mobius",
             "stars": 1264,
@@ -2738,7 +2738,7 @@
             "open_issues": 45,
             "owner": "OvermindDL1",
             "repo": "bucklescript-tea",
-            "stars": 598,
+            "stars": 597,
             "topics": [
               "bucklescript",
               "bucklescript-tea",
@@ -2922,7 +2922,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544472,
+            "stars": 545010,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2949,7 +2949,7 @@
             "open_issues": 67,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33812,
+            "stars": 33815,
             "topics": []
           },
           "first_seen": "2026-08-28T05:14:31.140Z"
@@ -2959,7 +2959,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:56:42.557Z",
+    "last_updated": "2026-11-30T02:35:14.302Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list. Feel free to contribute. :rocket:",
@@ -2971,7 +2971,7 @@
       "open_issues": 4,
       "owner": "sporto",
       "repo": "awesome-elm",
-      "stars": 3698,
+      "stars": 3697,
       "topics": [
         "awesome",
         "awesome-list",
